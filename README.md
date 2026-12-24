@@ -28,7 +28,6 @@ que tiram trabalho manual da operação.
   <img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-12303F?style=flat-square" alt="Automação">
 </p>
 
-🌐 [genfisio.com.br](https://genfisio.com.br) · 📍 Recife, PE · 🏢 Techmetria
 
 </div>
 
