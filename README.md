@@ -80,7 +80,6 @@ painel onde a operação acompanha tudo.
 | **TechLink** | Monitoramento de leituras IoT: condomínios, dispositivos e consumo, com sincronização via API e ingestão em tempo real via MQTT | PHP · Laravel |
 | **PLIP** *(nova geração)* | Painel de Leitura e Indicadores de Produtividade: gestão operacional e analítica das medições de água, gás e energia | Vue |
 | **AutoCont** | Automação com concessionárias: monitoramento, sincronização e emissão de segundas vias de água, esgoto e gás para condomínios | PHP |
-| **[IoT Monitor](https://github.com/Techmetria-Diego/IoT_Monitor)** | Monitoramento de consumo de sistemas IoT com automação via Google Drive *(repositório público)* | TypeScript |
 
 ### Aplicativos de campo
 
@@ -93,7 +92,7 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 | **Coleta GL** | Coleta de leituras de medidores Group Link One pelos corredores do condomínio | Kotlin nativo |
 | **Piot** | Monitora e configura transmissores de medidores de água pelo celular, via receptor USB/OTG — substitui o programa de desktop em campo | Flutter · Dart |
 | **AppLeitura Visual + Telemetria** | Leitura visual combinada com telemetria | Flutter · Dart |
-| **NovoAppLeitura** | Aplicativo oficial de leitura visual, incluindo módulo de energia | Flutter · Dart |
+| **NovoAppLeitura** *(módulo de energia)* | Módulo de energia do aplicativo de leitura visual | Flutter · Dart |
 | **Temetra 2.0** | Leitura de medidores EverBlu Cyble Enhanced | Flutter · Dart |
 
 ### Hardware e rádio
