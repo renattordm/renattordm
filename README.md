@@ -22,7 +22,10 @@ que tiram trabalho manual da operação.
 </p>
 
 <p>
-  <code>SaaS Saúde</code> <code>Telemetria IoT</code> <code>Apps de Campo</code> <code>Automação</code>
+  <img src="https://img.shields.io/badge/SaaS_Sa%C3%BAde-0E6FB8?style=flat-square" alt="SaaS Saúde">
+  <img src="https://img.shields.io/badge/Telemetria_IoT-12B5CB?style=flat-square" alt="Telemetria IoT">
+  <img src="https://img.shields.io/badge/Apps_de_Campo-17C79B?style=flat-square" alt="Apps de Campo">
+  <img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-12303F?style=flat-square" alt="Automação">
 </p>
 
 
