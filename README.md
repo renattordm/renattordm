@@ -76,7 +76,7 @@ painel onde a operação acompanha tudo.
 ### Plataformas e monitoramento
 
 | Projeto | O que faz | Stack |
-|---|---|---|---|
+|---|---|---|
 | **TechLink** | Monitoramento de leituras IoT: condomínios, dispositivos e consumo, com sincronização via API e ingestão em tempo real via MQTT | PHP · Laravel |
 | **PLIP** *(nova geração)* | Painel de Leitura e Indicadores de Produtividade: gestão operacional e analítica das medições de água, gás e energia | Vue |
 | **AutoCont** | Automação com concessionárias: monitoramento, sincronização e emissão de segundas vias de água, esgoto e gás para condomínios | PHP |
@@ -88,7 +88,7 @@ Ferramentas usadas por técnicos andando pelos condomínios — leitura visual,
 coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 
 | Projeto | O que faz | Stack |
-|---|---|---|---|
+|---|---|---|
 | **AppLeitura Telemetria** | Leitura de telemetria de medidores Izar e Cyble | Flutter · Dart |
 | **Coleta GL** | Coleta de leituras de medidores Group Link One pelos corredores do condomínio | Kotlin nativo |
 | **Piot** | Monitora e configura transmissores de medidores de água pelo celular, via receptor USB/OTG — substitui o programa de desktop em campo | Flutter · Dart |
@@ -99,7 +99,7 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 ### Hardware e rádio
 
 | Projeto | O que faz | Stack |
-|---|---|---|---|
+|---|---|---|
 | **Antena Cyble** | Firmware de antena portátil para leitura de medidores Itron EverBlu Cyble em 433 MHz | ESP32-C3 · CC1101 · C++ |
 
 ---
@@ -107,7 +107,7 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 ## 📊 Produtividade, gestão e automação
 
 | Projeto | O que faz | Stack |
-|---|---|---|---|
+|---|---|---|
 | **PLIP** | Painel de Leituras e Indicadores de Produtividade das equipes de medição | TypeScript |
 | **TechSuite** | Sistema modular de gestão empresarial: manutenção de veículos e horas extras, preparado para novos módulos | Laravel 12 · Vue 3 · PostgreSQL |
 
