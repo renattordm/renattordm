@@ -91,8 +91,6 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 | **AppLeitura Telemetria** | Leitura de telemetria de medidores Izar e Cyble | Flutter · Dart |
 | **Coleta GL** | Coleta de leituras de medidores Group Link One pelos corredores do condomínio | Kotlin nativo |
 | **Piot** | Monitora e configura transmissores de medidores de água pelo celular, via receptor USB/OTG — substitui o programa de desktop em campo | Flutter · Dart |
-| **AppLeitura Visual + Telemetria** | Leitura visual combinada com telemetria | Flutter · Dart |
-| **NovoAppLeitura** *(módulo de energia)* | Módulo de energia do aplicativo de leitura visual | Flutter · Dart |
 | **Temetra 2.0** | Leitura de medidores EverBlu Cyble Enhanced | Flutter · Dart |
 
 ### Hardware e rádio
