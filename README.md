@@ -22,6 +22,7 @@ que tiram trabalho manual da operação.
 </p>
 
 <p>
+  <code>SaaS Saúde</code> <code>Telemetria IoT</code> <code>Apps de Campo</code> <code>Automação</code>
 </p>
 
 
