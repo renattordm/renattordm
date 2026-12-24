@@ -4,11 +4,9 @@
 
 ### Desenvolvedor full-stack · Recife, PE
 
-**Construo produtos em produção — da interface ao dispositivo em campo.**
-
-SaaS para a área da saúde, telemetria e medição individualizada em
-condomínios, aplicativos de leitura para equipes de campo e automações
-que tiram trabalho manual da operação.
+Trabalho com sistemas em produção: um SaaS para clínicas de
+fisioterapia, telemetria e medição individualizada em condomínios e
+os aplicativos que as equipes de leitura usam em campo.
 
 <p>
   <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"></a>
@@ -37,9 +35,9 @@ que tiram trabalho manual da operação.
 
 | Frente | O que construo | Em destaque |
 |---|---|---|
-| 🩺 **Saúde** | SaaS completo de gestão para clínicas de fisioterapia, web + aplicativo Android sobre a mesma API | **GenFisio** |
+| 🩺 **Saúde** | Gestão para clínicas de fisioterapia: sistema web e aplicativo Android usando a mesma API | **GenFisio** |
 | 📡 **Telemetria e medição** | Leitura remota e em campo de medidores de água, gás e energia em condomínios: plataformas web, APIs, apps Android, rádio/RF, Bluetooth e MQTT | **TechLink · Coleta GL · AppLeitura Telemetria** |
-| 📊 **Produtividade e gestão** | Painéis de leituras e indicadores, automação com concessionárias e gestão empresarial modular | **PLIP · AutoCont · TechSuite** |
+| 📊 **Produtividade e gestão** | Painéis de leituras e indicadores, automação com concessionárias e sistema de gestão interno | **PLIP · AutoCont · TechSuite** |
 
 > A maior parte do código é de produtos em produção e de empresas, por isso
 > os repositórios são privados. Este portfólio lista apenas projetos que eu
@@ -50,11 +48,11 @@ que tiram trabalho manual da operação.
 
 ## 🩺 Saúde — GenFisio
 
-Produto que criei e mantenho em produção para fisioterapeutas e clínicas:
-agenda, prontuário eletrônico com anamneses e evoluções, financeiro,
-contratos com assinatura digital, relatórios, lembretes e assinatura de
-planos com pagamento online. O que é feito no aplicativo aparece no web,
-e vice-versa — um único sistema, uma única API.
+Criei e mantenho o GenFisio, usado por fisioterapeutas e clínicas:
+agenda, prontuário com anamneses e evoluções, financeiro, contratos com
+assinatura digital, relatórios, lembretes e planos com pagamento online.
+O aplicativo usa a mesma API do sistema web, então o que é feito num
+aparece no outro.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
@@ -67,10 +65,9 @@ e vice-versa — um único sistema, uma única API.
 
 ## 📡 Telemetria e medição — Techmetria
 
-Medição individualizada de água, gás e energia em condomínios residenciais
-e comerciais. Trabalho em todas as camadas: o medidor que transmite por
-rádio, o aplicativo do técnico em campo, as integrações que recebem as leituras e o
-painel onde a operação acompanha tudo.
+Medição individualizada de água, gás e energia em condomínios. Atuo em
+todas as partes: o medidor que transmite por rádio, o aplicativo do
+técnico, as integrações que recebem as leituras e o painel da operação.
 
 ### Plataformas e monitoramento
 
@@ -82,8 +79,8 @@ painel onde a operação acompanha tudo.
 
 ### Aplicativos de campo
 
-Ferramentas usadas por técnicos andando pelos condomínios — leitura visual,
-coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
+Aplicativos que os técnicos usam nos condomínios para leitura visual,
+coleta por rádio/Bluetooth e configuração de transmissores.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
@@ -105,7 +102,7 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 | Projeto | O que faz | Stack |
 |---|---|---|
 | **PLIP** | Painel de Leituras e Indicadores de Produtividade das equipes de medição | Next.js · React · TypeScript · PostgreSQL |
-| **TechSuite** | Sistema modular de gestão empresarial: manutenção de veículos e horas extras, preparado para novos módulos | Laravel 12 · Vue 3 · Inertia · PostgreSQL |
+| **TechSuite** | Gestão interna da empresa: manutenção de veículos e horas extras, em módulos | Laravel 12 · Vue 3 · Inertia · PostgreSQL |
 
 ---
 
@@ -123,12 +120,12 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 
 ## Como eu trabalho
 
-- **Produto em produção primeiro** — sistema bom é o que a equipe usa todo
-  dia, no escritório e no corredor do condomínio.
-- **Ponta a ponta** — do firmware do leitor ao painel de indicadores,
-  passando por API, aplicativo e automação.
-- **Evolução contínua** — produtos que crescem por etapas, sem parar a
-  operação de quem usa todo dia.
+- Meus sistemas rodam em produção e são usados todo dia pela operação —
+  no escritório e no corredor do condomínio.
+- Trabalho em todas as camadas quando precisa: firmware do leitor, API,
+  aplicativo e painel.
+- Prefiro evoluir o que já está no ar em etapas pequenas, sem parar quem
+  depende do sistema.
 
 ---
 
