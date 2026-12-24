@@ -39,12 +39,13 @@ que tiram trabalho manual da operação.
 | Frente | O que construo | Em destaque |
 |---|---|---|
 | 🩺 **Saúde** | SaaS completo de gestão para clínicas de fisioterapia, web + aplicativo Android sobre a mesma API | **GenFisio** |
-| 📡 **Telemetria e medição** | Leitura remota e em campo de medidores de água, gás e energia em condomínios: plataformas web, APIs, apps Android, rádio/RF, Bluetooth e MQTT | **TechLink · Coleta GL · AppLeitura** |
-| 📊 **Produtividade e gestão** | Painéis de leituras e indicadores, automação com concessionárias, gestão de frota e de tarefas | **PLIP · AutoCont · TechSuite** |
+| 📡 **Telemetria e medição** | Leitura remota e em campo de medidores de água, gás e energia em condomínios: plataformas web, APIs, apps Android, rádio/RF, Bluetooth e MQTT | **TechLink · Coleta GL · AppLeitura Telemetria** |
+| 📊 **Produtividade e gestão** | Painéis de leituras e indicadores, automação com concessionárias e gestão empresarial modular | **PLIP · AutoCont · TechSuite** |
 
 > A maior parte do código é de produtos em produção e de empresas, por isso
-> os repositórios são privados. Este perfil apresenta os projetos, o papel
-> de cada um e as tecnologias envolvidas.
+> os repositórios são privados. Este portfólio lista apenas projetos que eu
+> criei — projetos de outras pessoas, mesmo com a minha contribuição, ficam
+> de fora.
 
 ---
 
@@ -69,21 +70,17 @@ e vice-versa — um único sistema, uma única API.
 
 Medição individualizada de água, gás e energia em condomínios residenciais
 e comerciais. Trabalho em todas as camadas: o medidor que transmite por
-rádio, o aplicativo do técnico em campo, a API que recebe as leituras e o
+rádio, o aplicativo do técnico em campo, as integrações que recebem as leituras e o
 painel onde a operação acompanha tudo.
 
-### Plataformas, APIs e monitoramento
+### Plataformas e monitoramento
 
 | Projeto | Organização | O que faz | Stack |
 |---|---|---|---|
 | **TechLink** | `techmetr` | Monitoramento de leituras IoT: condomínios, dispositivos e consumo, com sincronização via API e ingestão em tempo real via MQTT | PHP · Laravel |
-| **API** | `techmetr` | API central que atende os aplicativos de leitura e os sistemas internos | PHP · Laravel |
 | **PLIP** *(nova geração)* | `techmetr` | Painel de Leitura e Indicadores de Produtividade: gestão operacional e analítica das medições de água, gás e energia | Vue |
 | **AutoCont** | `techgestao` | Automação com concessionárias: monitoramento, sincronização e emissão de segundas vias de água, esgoto e gás para condomínios | PHP |
-| **SGCAC** *(reescrita)* | `techmetr` | Modernização do sistema legado de gestão em Laravel, incorporando a API do app de leitura | Laravel |
-| **Nexus / API Devices** | `techmetr` | Serviços de integração com dispositivos e sistemas de telemetria | PHP · Laravel |
 | **[IoT Monitor](https://github.com/Techmetria-Diego/IoT_Monitor)** | `Techmetria-Diego` | Monitoramento de consumo de sistemas IoT com automação via Google Drive *(repositório público)* | TypeScript |
-| **IoT Acompanhamento** | `Techmetria-Diego` | Automação de relatórios dos sistemas de monitoramento de água e gás | — |
 
 ### Aplicativos de campo
 
@@ -98,19 +95,12 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 | **AppLeitura Visual + Telemetria** | `Techmetria-Diego` | Leitura visual combinada com telemetria | Flutter · Dart |
 | **NovoAppLeitura** | `Techmetria-Diego` / `techmetr` | Aplicativo oficial de leitura visual, incluindo módulo de energia | Flutter · Dart |
 | **Temetra 2.0** | `Techmetria-Diego` | Leitura de medidores EverBlu Cyble Enhanced | Flutter · Dart |
-| **AppLeitura** | `techmetr` | Geração anterior do aplicativo de leitura das equipes | Flutter · Dart |
 
 ### Hardware e rádio
 
 | Projeto | Organização | O que faz | Stack |
 |---|---|---|---|
 | **Antena Cyble** | `Techmetria-Diego` | Firmware de antena portátil para leitura de medidores Itron EverBlu Cyble em 433 MHz | ESP32-C3 · CC1101 · C++ |
-
-### Experimentos de leitura
-
-Protótipos pessoais que exploraram leitura de medidores por rádio e
-telemetria Izar — base de aprendizado para os produtos de campo:
-`aqua-radio-reader`, `water-gaz-reader-izar` e `leitura-rf`.
 
 ---
 
@@ -120,8 +110,6 @@ telemetria Izar — base de aprendizado para os produtos de campo:
 |---|---|---|---|
 | **PLIP** | `techmetr` / pessoal | Painel de Leituras e Indicadores de Produtividade das equipes de medição | TypeScript |
 | **TechSuite** | `techmetr` | Sistema modular de gestão empresarial: manutenção de veículos e horas extras, preparado para novos módulos | Laravel 12 · Vue 3 · PostgreSQL |
-| **TechManutenção** | `techmetr` | Gestão de frota e manutenções de veículos | Vue |
-| **TechGestor** | `techmetr` | Gestão de tarefas com controle de tempo | Vue |
 
 ---
 
@@ -143,8 +131,8 @@ telemetria Izar — base de aprendizado para os produtos de campo:
   dia, no escritório e no corredor do condomínio.
 - **Ponta a ponta** — do firmware do leitor ao painel de indicadores,
   passando por API, aplicativo e automação.
-- **Evolução contínua** — sistemas legados modernizados por etapas, sem
-  parar a operação.
+- **Evolução contínua** — produtos que crescem por etapas, sem parar a
+  operação de quem usa todo dia.
 
 ---
 
