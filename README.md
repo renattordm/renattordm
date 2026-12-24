@@ -59,7 +59,7 @@ e vice-versa — um único sistema, uma única API.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| **GenFisio** *(web)* | Sistema de gestão multi-clínica: agenda com sincronização Google, prontuário, financeiro, contratos, relatórios e planos | Laravel · Vue 3 · Inertia · PostgreSQL |
+| **GenFisio** *(web)* | Sistema de gestão multi-clínica: agenda com sincronização Google, prontuário, financeiro, contratos, relatórios e planos | Laravel 12 · Vue 3 · Inertia · PostgreSQL |
 | **GenFisio App** *(Android)* | Aplicativo completo com os mesmos módulos do web, usando o mesmo login e a mesma API | Flutter · Dart |
 
 👉 [genfisio.com.br](https://genfisio.com.br)
@@ -77,9 +77,9 @@ painel onde a operação acompanha tudo.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| **TechLink** | Monitoramento de leituras IoT: condomínios, dispositivos e consumo, com sincronização via API e ingestão em tempo real via MQTT | PHP · Laravel |
-| **PLIP** *(nova geração)* | Painel de Leitura e Indicadores de Produtividade: gestão operacional e analítica das medições de água, gás e energia | Vue |
-| **AutoCont** | Automação com concessionárias: monitoramento, sincronização e emissão de segundas vias de água, esgoto e gás para condomínios | PHP |
+| **TechLink** | Monitoramento de leituras IoT: condomínios, dispositivos e consumo, com sincronização via API e ingestão em tempo real via MQTT | Laravel · Vue 3 |
+| **PLIP** *(nova geração)* | Painel de Leitura e Indicadores de Produtividade: gestão operacional e analítica das medições de água, gás e energia | Laravel · Vue 3 · TypeScript · PostgreSQL |
+| **AutoCont** | Automação com concessionárias: monitoramento, sincronização e emissão de segundas vias de água, esgoto e gás para condomínios | Laravel · Vue 3 · Inertia |
 
 ### Aplicativos de campo
 
@@ -97,7 +97,7 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| **Antena Cyble** | Firmware de antena portátil para leitura de medidores Itron EverBlu Cyble em 433 MHz | ESP32-C3 · CC1101 · C++ |
+| **Antena Cyble** | Firmware de antena portátil para leitura de medidores Itron EverBlu Cyble em 433 MHz | ESP32-C3 · CC1101 · C++ · PlatformIO |
 
 ---
 
@@ -105,8 +105,8 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| **PLIP** | Painel de Leituras e Indicadores de Produtividade das equipes de medição | TypeScript |
-| **TechSuite** | Sistema modular de gestão empresarial: manutenção de veículos e horas extras, preparado para novos módulos | Laravel 12 · Vue 3 · PostgreSQL |
+| **PLIP** | Painel de Leituras e Indicadores de Produtividade das equipes de medição | Next.js · React · TypeScript · PostgreSQL |
+| **TechSuite** | Sistema modular de gestão empresarial: manutenção de veículos e horas extras, preparado para novos módulos | Laravel 12 · Vue 3 · Inertia · PostgreSQL |
 
 ---
 
@@ -136,7 +136,5 @@ coleta por rádio/Bluetooth e configuração de transmissores pelo celular.
 <div align="center">
 
 **Renato Moura** · Recife, PE
-
-🌐 [genfisio.com.br](https://genfisio.com.br)
 
 </div>
